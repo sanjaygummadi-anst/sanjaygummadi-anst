@@ -1,345 +1,90 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Sanjay%20Gummadi&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20Business%20Intelligence%20%7C%20Data%20Visualization&descAlignY=55&descSize=18" width="100%"/>
+# Sanjay Gummadi
 
+**Data Analyst | Business Intelligence | Data Visualization**
+
+[+91 7815895795](tel:+917815895795) · [sanjaygummadi.anst@gmail.com](mailto:sanjaygummadi.anst@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sanjay-gummadi-737078456) · [GitHub](https://github.com/sanjaygummadi-anst) · Hyderabad, India
+
+</div>
+
+## Summary
+
+Aspiring Data Analyst and Computer Science Engineering student with a strong foundation in SQL, Microsoft Excel, Power BI, and Python for data analysis. Skilled in data cleaning, transformation, exploratory data analysis, data modeling, and interactive dashboard development. Interested in transforming structured datasets into actionable business insights through analytical problem-solving, statistical analysis, and effective data visualization to support data-driven decision-making.
+
+## Education
+
+| Qualification | Institution | Years | Result |
+|---|---|---|---|
+| B.Tech in Computer Science and Engineering | St. Martin's Engineering College | 2023–2027 | 8.5/10 CGPA |
+| Intermediate (10+2) | New Chaitanya Junior College | 2021–2023 | 94.9% |
+
+## Technical Skills
+
+<div align="center">
+
+<img alt="Microsoft Excel" src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge" />
+<img alt="SQL" src="https://img.shields.io/badge/SQL-2563EB?style=for-the-badge" />
+<img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" />
+<img alt="Power Query" src="https://img.shields.io/badge/Power%20Query-107C41?style=for-the-badge" />
+<img alt="DAX" src="https://img.shields.io/badge/DAX-7030A0?style=for-the-badge" />
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Turning+Data+into+Business+Insights;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Building+Dashboards+and+Business+KPIs;Open+to+Data+Analyst+and+BI+Roles" alt="Typing SVG" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/B.Tech-Computer%20Science%20Engineering-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/CGPA-8.5%2F10-7C3AED?style=for-the-badge&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Location-Hyderabad%2C%20India-8B5CF6?style=for-the-badge&logo=googlemaps&logoColor=white" />
-
-<br/><br/>
-
-<a href="https://sanjaygummadi01.github.io/skillfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/sanjaygummadi">
-  <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:sanjaygummadi.devr@gmail.com">
-  <img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://github.com/sanjaygummadi01">
-  <img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=sanjaygummadi01&style=for-the-badge&color=6d28d9&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/sanjaygummadi01?style=for-the-badge&color=7c3aed&labelColor=0d1117&logo=github&label=FOLLOWERS" />
-<img src="https://img.shields.io/github/stars/sanjaygummadi01?style=for-the-badge&color=8b5cf6&labelColor=0d1117&logo=github&label=STARS" />
-
-</div>
-
----
-
-## 🧠 About Me
-
-I'm an aspiring **Data Analyst** pursuing a B.Tech in Computer Science Engineering at St. Martin's Engineering College, Hyderabad (2027 graduating batch). My focus is transforming raw data into business insights through data cleaning, SQL analysis, data modeling and interactive dashboards.
-
-- **Excel** — Data cleaning, lookup functions, conditional aggregations, PivotTables and reporting.
-- **SQL & MySQL** — Querying relational databases, joins, aggregations, subqueries and analytical SQL practice.
-- **Power BI** — Power Query, star schema modeling, relationships, DAX measures, time intelligence, ranking and KPI dashboards.
-- **Python** — Programming fundamentals, data handling and machine learning project experience; developing Pandas and NumPy skills.
-- **Data Visualization** — Communicating trends and business performance through dashboards, supported by my frontend and UI/UX background.
-- **AI & Automation** — Exploring AI-assisted analysis and n8n workflows with an emphasis on validating outputs.
-
-### 🎯 Open To
-
-| Role | Mode | Engagement |
-|:---|:---|:---|
-| Data Analyst | On-site / Hybrid / Remote | Internship / Entry-level |
-| Business Intelligence Analyst | On-site / Hybrid / Remote | Internship / Entry-level |
-| Reporting / MIS Analyst | On-site / Hybrid / Remote | Internship / Entry-level |
-| Data Analytics Intern | On-site / Hybrid / Remote | Internship / PPO |
-
----
-
-## 🛠️ Tech Stack
-
-**Core Analytics Tools**
-
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge" /> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" /> <img src="https://img.shields.io/badge/DAX-6D28D9?style=for-the-badge" /> <img src="https://img.shields.io/badge/Power%20Query-107C41?style=for-the-badge" />
-
-**Programming & Databases**
-
-<img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" />
-
-**Development & Supporting Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,react,typescript,figma&theme=dark" />
-
-| Domain | Skills |
-|---|---|
-| Data preparation | Cleaning, transformation, missing values, validation |
-| Excel | IF, SUMIFS, COUNTIFS, lookups, PivotTables |
-| SQL | Joins, GROUP BY, filtering, subqueries, analytical queries |
-| Power BI | Data modeling, relationships, slicers, interactive reporting |
-| DAX | CALCULATE, FILTER, SUMX, DIVIDE, RANKX, time intelligence |
-| Python | Fundamentals, OOP, data handling; Pandas and NumPy learning |
-| Business analytics | Revenue analysis, KPI reporting, growth and contribution analysis |
-
----
-
-## 🚀 Featured Projects
-
-<details open>
-<summary><b>📊 Power BI — Sales & Business Performance Analysis (Hands-on practice)</b></summary>
-
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img alt="MySQL" src="https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white" />
+<img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-176B87?style=for-the-badge" />
 <br/>
 
-A sales analytics practice model built using transaction, customer, product and calendar tables.
-
-| Attribute | Detail |
-|---|---|
-| Stack | Excel, Power BI, DAX |
-| Data model | Star schema, one-to-many relationships, active and inactive date relationships |
-| KPIs | Revenue, transaction count, average order value, customer revenue, shipping performance |
-| Analysis | YTD, MTD, QTD, MoM, YoY, product and customer rankings |
-| Reporting | KPI cards, slicers, tables and trend charts |
-
-</details>
-
-<details>
-<summary><b>📈 Interactive Analytics Dashboard</b></summary>
-
+<img alt="Git" src="https://img.shields.io/badge/Git-BD351F?style=for-the-badge&logo=git&logoColor=white" />
+<img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" />
+<img alt="MySQL Workbench" src="https://img.shields.io/badge/MySQL%20Workbench-405675?style=for-the-badge&logo=mysql&logoColor=white" />
 <br/>
 
-A web dashboard for presenting sales metrics and user growth with interactive date filters and charts.
+</div>
 
-| Attribute | Detail |
+| Area | Skills |
 |---|---|
-| Stack | React, TypeScript, CSS |
-| Focus | KPI presentation, trend visualization and dashboard usability |
-| Live demo | [View Dashboard](https://sanjaygummadi01.github.io/analytics-dashboard/) |
+| Microsoft Excel | Advanced Functions, Pivot Tables, Lookup Functions, Data Cleaning, Conditional Formatting, Power Query |
+| SQL & Databases | MySQL, Joins, Subqueries, CTEs, Window Functions, Aggregate Functions, Data Extraction |
+| Power BI | Power Query, DAX, Data Modeling, Star Schema, Table Relationships, KPI Development, Interactive Dashboards |
+| Python | Pandas, NumPy, Matplotlib, Data Manipulation, Exploratory Data Analysis (EDA) |
+| Data Analytics | Data Cleaning, Data Transformation, Descriptive Statistics, Trend Analysis, Business Reporting, Data Visualization |
+| AI & Productivity | Prompt Engineering, Generative AI Tools, AI-Assisted Data Analysis |
+| Developer Tools | Git, GitHub, Jupyter Notebook, VS Code, MySQL Workbench |
 
-</details>
+## Projects
 
-<details>
-<summary><b>📡 Antenna Signal Strength Prediction</b></summary>
+### Retail Business Intelligence & Sales Analytics
 
-<br/>
+*Microsoft Excel, MySQL, Power BI, Power Query, DAX*
 
-An academic machine learning project for predicting antenna signal performance from input features.
+- Developed an end-to-end retail analytics solution to evaluate sales performance, profitability, customer behavior, and regional business trends.
+- Applied SQL queries, data cleaning techniques, and star schema modeling to transform transactional data into structured analytical datasets.
+- Designed interactive Power BI dashboards with DAX-based KPIs for revenue, profit margin, sales growth, and product performance to support business decisions.
 
-| Attribute | Detail |
-|---|---|
-| Stack | Python, Flask, Random Forest Regression |
-| Workflow | Dataset upload, model training and prediction |
-| Evaluation | MAE, RMSE and R² |
-| Focus | Predictive analytics and model evaluation |
+### Customer Retention & Revenue Intelligence
 
-</details>
+*Python, Pandas, NumPy, MySQL, Power BI*
 
-<details>
-<summary><b>📉 DataViz — Interactive Data Visualization Dashboard</b></summary>
+- Analyzed customer transaction data using Python and SQL to identify purchasing behavior, revenue patterns, and customer retention opportunities.
+- Performed Recency, Frequency, and Monetary (RFM) segmentation and cohort analysis to identify high-value, loyal, and inactive customer segments.
+- Developed interactive dashboards to visualize repeat purchase behavior, customer segments, retention trends, and revenue contribution.
 
-<br/>
+### Supply Chain & Operational Risk Analytics
 
-A web application for visualizing structured data through reusable dashboard components.
+*Microsoft Excel, MySQL, Python, Power BI*
 
-| Attribute | Detail |
-|---|---|
-| Stack | React, JavaScript, HTML, CSS |
-| Focus | Data presentation and responsive dashboard design |
-| Repository | [DataViz](https://github.com/sanjaygummadi01/dataviz) |
+- Analyzed supply chain and logistics data to identify delivery delays, operational inefficiencies, and regional performance patterns.
+- Applied SQL and Python-based exploratory data analysis to evaluate shipping performance, product demand, and factors associated with delivery delays.
+- Built interactive Power BI dashboards to monitor on-time delivery rates, late shipments, operational KPIs, and supply chain risk indicators.
 
-</details>
+## Certifications
 
-### Analytics Portfolio Roadmap
+- **Python for Data** — Google
+- **Prompt Engineering for AI** — IBM
+- **Claude 101** — Anthropic
 
-| Project | Planned analysis | Status |
-|---|---|---|
-| Retail Sales & Business Performance | Sales trends, revenue, product and regional performance | Planned |
-| Customer Retention & RFM Analysis | Customer segmentation, retention and purchase behavior | Planned |
-| HR Attrition Analysis | Employee attrition trends and workforce indicators | Planned |
-
----
-
-## 🤖 AI-Assisted Analytics & Automation
-
-| Domain | Application |
-|---|---|
-| AI-assisted analytics | Exploring query drafting, formula debugging and insight summaries |
-| Workflow automation | Exploring n8n for repeatable data workflows |
-| Data validation | Checking AI-generated calculations against source data |
-| Dashboard design | Applying UI/UX principles to communicate business metrics |
-
----
-
-## 💼 Experience & Job Simulations
-
-### Front-End Software Engineering Job Simulation
-**Skyscanner (via Forage)** · `Jun 2026`
-
-Completed front-end engineering tasks through Skyscanner's Forage virtual experience program.
-
-- Developed a Backpack React Web Application using React.js and component-based architecture
-- Applied React.js best practices to build reusable components and maintain a clean, scalable codebase
-
-`React.js` `JavaScript` `Component Architecture`
-
-### Web Technologies Intern
-**Niltech Edu** · `Feb 2024`
-
-Completed a Web Technologies internship focused on core front-end development.
-
-- Worked with HTML, CSS, JavaScript, and responsive design principles
-- Strengthened front-end development and debugging skills; received Internship Completion Certificate
-
-`HTML5` `CSS3` `JavaScript` `Responsive Design`
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-| 🏅 Recognition | 📋 Details |
-|---|---|
-| **Academic Excellence** | Maintaining 8.5/10 CGPA in B.Tech Computer Science Engineering |
-| **Intermediate (10+2) Score** | Scored 94.9% at New Chaitanya Junior College, Telangana |
-| **Forage Job Simulation** | Completed Skyscanner Front-End Software Engineering Job Simulation |
-| **Internship Completion** | Completed Web Technologies Internship at Niltech Edu with certification |
-
-</div>
-
----
-
-## 📜 Additional Technical Certifications
-
-**Meta**
-
-<img src="https://img.shields.io/badge/Meta-React%20Fundamentals-6D28D9?style=for-the-badge&logo=meta&logoColor=white" />
-
-**Microsoft**
-
-<img src="https://img.shields.io/badge/Microsoft-UI%2FUX%20Design-7C3AED?style=for-the-badge&logo=microsoft&logoColor=white" />
-
-**IBM**
-
-<img src="https://img.shields.io/badge/IBM-Web%20Development-8B5CF6?style=for-the-badge&logo=ibm&logoColor=white" />
-
----
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/sanjaygummadi01">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-<a href="https://geeksforgeeks.org/user/sanjaygummadi01">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-Profile-7C3AED?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-</a>
-<a href="https://hackerrank.com/sanjaygummadi01">
-  <img src="https://img.shields.io/badge/HackerRank-Profile-8B5CF6?style=for-the-badge&logo=hackerrank&logoColor=white" />
-</a>
-<a href="https://codechef.com/users/sanjaygummadi01">
-  <img src="https://img.shields.io/badge/CodeChef-Profile-A78BFA?style=for-the-badge&logo=codechef&logoColor=white" />
-</a>
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=sanjaygummadi01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=8B5CF6&text_color=c9d1d9&count_private=true" width="49%" />
-<img src="https://streak-stats.demolab.com?user=sanjaygummadi01&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="49%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjaygummadi01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=c9d1d9" width="49%" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-trophies.vercel.app/?username=sanjaygummadi01&theme=algolia&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sanjaygummadi01&theme=react-dark&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" width="100%" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/sanjaygummadi01/sanjaygummadi01/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-```yaml
-current_focus:
-  practicing:
-    - SQL for business analysis
-    - Power BI data modeling and DAX
-    - Excel reporting and data cleaning
-  learning:
-    - Python for data analysis with Pandas and NumPy
-    - Exploratory data analysis and business statistics
-  portfolio_roadmap:
-    - Retail Sales and Business Performance
-    - Customer Retention and RFM Analysis
-    - HR Attrition Analysis
-  open_to:
-    - Data Analyst internships and entry-level roles
-    - Business Intelligence and Reporting roles
-    - Data Analytics internships with PPO
-```
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-<a href="mailto:sanjaygummadi.devr@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/sanjaygummadi">
-  <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/sanjaygummadi01">
-  <img src="https://img.shields.io/badge/GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://sanjaygummadi01.github.io/skillfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-*"Turn data into insights, and insights into informed decisions."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&width=100%" width="100%"/>
-
-</div>
